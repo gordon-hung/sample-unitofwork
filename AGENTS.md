@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-unitofwork-sample**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **sample-unitofwork**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-unitofwork-sample`
-- Solution: `GHLearning.UnitOfWorkSample.sln`
+- GitHub: `gordon-hung/sample-unitofwork`
+- Solution: `SampleUnitOfWork.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
-- Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
+- Root namespace: `SampleUnitOfWork.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.UnitOfWorkSample.Repositories/GHLearning.UnitOfWorkSample.Repositories.csproj` (library/app)
-  - `src/GHLearning.UnitOfWorkSample.Services/GHLearning.UnitOfWorkSample.Services.csproj` (library/app)
-  - `src/GHLearning.UnitOfWorkSample.WebApi/GHLearning.UnitOfWorkSample.WebApi.csproj` (web)
-  - `src/GHLearning.UnitOfWorkSample/GHLearning.UnitOfWorkSample.csproj` (library/app)
-  - `tests/GHLearning.UnitOfWorkSample.RepositoryTests/GHLearning.UnitOfWorkSample.RepositoryTests.csproj` (tests)
-  - `tests/GHLearning.UnitOfWorkSample.ServiceTests/GHLearning.UnitOfWorkSample.ServiceTests.csproj` (tests)
-  - `tests/GHLearning.UnitOfWorkSample.WebApiTests/GHLearning.UnitOfWorkSample.WebApiTests.csproj` (tests)
-  - `tests/GHLearning.UnitOfWorkSampleTests/GHLearning.UnitOfWorkSampleTests.csproj` (tests)
+  - `src/SampleUnitOfWork.Repositories/SampleUnitOfWork.Repositories.csproj` (library/app)
+  - `src/SampleUnitOfWork.Services/SampleUnitOfWork.Services.csproj` (library/app)
+  - `src/SampleUnitOfWork.WebApi/SampleUnitOfWork.WebApi.csproj` (web)
+  - `src/SampleUnitOfWork/SampleUnitOfWork.csproj` (library/app)
+  - `tests/SampleUnitOfWork.RepositoryTests/SampleUnitOfWork.RepositoryTests.csproj` (tests)
+  - `tests/SampleUnitOfWork.ServiceTests/SampleUnitOfWork.ServiceTests.csproj` (tests)
+  - `tests/SampleUnitOfWork.WebApiTests/SampleUnitOfWork.WebApiTests.csproj` (tests)
+  - `tests/SampleUnitOfWorkTests/SampleUnitOfWorkTests.csproj` (tests)
 
 ## Build and test
 

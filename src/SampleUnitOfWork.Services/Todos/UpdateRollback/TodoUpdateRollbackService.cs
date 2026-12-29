@@ -1,0 +1,38 @@
+﻿using SampleUnitOfWork.Repositories.Todos;
+using SampleUnitOfWork.Repositories.Todos.Params;
+using Microsoft.Extensions.Logging;
+
+namespace SampleUnitOfWork.Services.Todos.UpdateRollback;
+internal class TodoUpdateRollbackService(
+	ILogger<TodoUpdateRollbackService> logger,
+	IUnitOfWork unitOfWork,
+	ITodoRepository repository) : ITodoUpdateRollbackService
+{
+	public async ValueTask<TodoUpdateRollbackResponse?> CommandAsync(TodoUpdateRollbackRequest request, CancellationToken cancellationToken = default)
+	{
+		if (await repository.GetByIdAsync(request.Id, cancellationToken).ConfigureAwait(false) is null)
+		{
+			return null;
+		}
+
+		await unitOfWork.BeginTransactionAsync(cancellationToken).ConfigureAwait(false);
+
+		try
+		{
+			await repository.UpdateAsync(new TodoUpdateParam
+			(
+				Id: request.Id,
+				Title: request.Title,
+				Description: request.Description
+			), cancellationToken).ConfigureAwait(false);
+
+			throw new ArgumentNullException(request.Id.ToString());
+		}
+		catch (Exception ex)
+		{
+			logger.LogError(ex, "An error occurred while updating the todo item with ID {Id}.", request.Id);
+			await unitOfWork.RollbackAsync(cancellationToken).ConfigureAwait(false);
+			throw;
+		}
+	}
+}

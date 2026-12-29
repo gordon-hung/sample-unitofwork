@@ -1,6 +1,6 @@
-# ghlearning-unitofwork-sample
+# sample-unitofwork
 
-[![.NET](https://github.com/gordon-hung/ghlearning-unitofwork-sample/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/ghlearning-unitofwork-sample/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/ghlearning-unitofwork-sample) [![codecov](https://codecov.io/gh/gordon-hung/ghlearning-unitofwork-sample/graph/badge.svg)](https://codecov.io/gh/gordon-hung/ghlearning-unitofwork-sample)
+[![.NET](https://github.com/gordon-hung/sample-unitofwork/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-unitofwork/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-unitofwork) [![codecov](https://codecov.io/gh/gordon-hung/sample-unitofwork/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-unitofwork)
 
 **English** | [繁體中文](README.zh-TW.md)
 
@@ -23,10 +23,10 @@ A unit of work is a single transaction that covers multiple insert, update and d
 
 | Project | Responsibility |
 |---|---|
-| `GHLearning.UnitOfWorkSample` | `IUnitOfWork` / `UnitOfWork`, `IMySqlConnectionFactory`, connection options |
-| `GHLearning.UnitOfWorkSample.Repositories` | `ITodoRepository` / `TodoRepository` (Dapper) |
-| `GHLearning.UnitOfWorkSample.Services` | One service per use case: add, get by id, query, update, update with rollback |
-| `GHLearning.UnitOfWorkSample.WebApi` | `TodosController`, `Program.cs` |
+| `SampleUnitOfWork` | `IUnitOfWork` / `UnitOfWork`, `IMySqlConnectionFactory`, connection options |
+| `SampleUnitOfWork.Repositories` | `ITodoRepository` / `TodoRepository` (Dapper) |
+| `SampleUnitOfWork.Services` | One service per use case: add, get by id, query, update, update with rollback |
+| `SampleUnitOfWork.WebApi` | `TodosController`, `Program.cs` |
 | `tests/*` | Unit of work, repository, service and Web API tests; they use an in-memory SQLite database, so MySQL is not needed |
 
 ## Endpoints
@@ -45,7 +45,7 @@ Prerequisites: [.NET 11 SDK](https://dotnet.microsoft.com/download) and MySQL (c
 ```bash
 dotnet build
 dotnet test
-dotnet run --project src/GHLearning.UnitOfWorkSample.WebApi
+dotnet run --project src/SampleUnitOfWork.WebApi
 ```
 
 ## For AI agents

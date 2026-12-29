@@ -1,7 +1,7 @@
 using System.Data;
 using Microsoft.Data.Sqlite;
 
-namespace GHLearning.UnitOfWorkSample.TestShared;
+namespace SampleUnitOfWork.TestShared;
 
 /// <summary>
 /// In-memory SQLite database that stands in for MySQL, so tests run the real SQL and real transactions

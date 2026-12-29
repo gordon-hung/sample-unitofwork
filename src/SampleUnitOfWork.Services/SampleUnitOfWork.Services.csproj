@@ -1,0 +1,8 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\SampleUnitOfWork.Repositories\SampleUnitOfWork.Repositories.csproj" />
+    <ProjectReference Include="..\SampleUnitOfWork\SampleUnitOfWork.csproj" />
+  </ItemGroup>
+
+</Project>
