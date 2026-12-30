@@ -1,6 +1,6 @@
 # sample-unitofwork
 
-[![.NET](https://github.com/gordon-hung/sample-unitofwork/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-unitofwork/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/gordon-hung/sample-unitofwork) [![codecov](https://codecov.io/gh/gordon-hung/sample-unitofwork/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-unitofwork)
+[![.NET](https://github.com/gordon-hung/sample-unitofwork/actions/workflows/dotnet.yml/badge.svg)](https://github.com/gordon-hung/sample-unitofwork/actions/workflows/dotnet.yml) [![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-blue)](https://deepwiki.com/gordon-hung/sample-unitofwork) [![codecov](https://codecov.io/gh/gordon-hung/sample-unitofwork/graph/badge.svg)](https://codecov.io/gh/gordon-hung/sample-unitofwork)
 
 [English](README.md) | **繁體中文**
 
