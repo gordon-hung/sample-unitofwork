@@ -41,8 +41,8 @@ public class TodoAddServiceTests
 		var service = new TodoAddService(logger, uow, repo);
 
 		var request = new TodoAddRequest("標題", "描述");
-		repo.AddAsync(Arg.Any<TodoAddParam>(), Arg.Any<CancellationToken>())
-			.Returns(_ => throw new InvalidOperationException("fail")); // 使用 lambda 傳回 ValueTask 例外
+		repo.When(x => x.AddAsync(Arg.Any<TodoAddParam>(), Arg.Any<CancellationToken>()).AsTask())
+			.Do(_ => throw new InvalidOperationException("fail")); // 使用 lambda 傳回 ValueTask 例外
 
 		// Act & Assert
 		await Assert.ThrowsAsync<InvalidOperationException>(() => service.CommandAsync(request).AsTask());

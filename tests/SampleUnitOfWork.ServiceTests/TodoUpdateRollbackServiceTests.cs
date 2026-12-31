@@ -29,7 +29,7 @@ public class TodoUpdateRollbackServiceTests
 		Received.InOrder(() =>
 		{
 			_unitOfWork.BeginTransactionAsync(Arg.Any<CancellationToken>());
-			_repository.UpdateAsync(new TodoUpdateParam(1, "新標題", "新描述"), Arg.Any<CancellationToken>());
+			_repository.UpdateAsync(new TodoUpdateParam(1, "新標題", "新描述"), Arg.Any<CancellationToken>()).AsTask();
 			_unitOfWork.RollbackAsync(Arg.Any<CancellationToken>());
 		});
 		await _unitOfWork.DidNotReceive().CommitAsync(Arg.Any<CancellationToken>());
