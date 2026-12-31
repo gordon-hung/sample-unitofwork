@@ -75,4 +75,4 @@ app.MapHealthChecks("/healthz", new HealthCheckOptions
 	}
 });
 
-app.Run();
+await app.RunAsync().ConfigureAwait(false);
